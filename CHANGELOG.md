@@ -1,7 +1,8 @@
 # Changelog
 
-## Unreleased (2026-12-16)
+## Unreleased
 
+- Muse (Meta): new [whatsapp-for-muse](https://github.com/wapliss/whatsapp-for-muse) repository. README: Muse and Codex added to the assistants table.
 - Repositories moved to the [wapliss](https://github.com/wapliss) GitHub organization (old `proteuscrypto/...` links redirect). Official MCP Registry name is now `io.github.wapliss/wapliss`; `io.github.proteuscrypto/wapliss` is deprecated.
 
 ## 1.1.0 (2026-12-16)

@@ -1,7 +1,7 @@
 <h1 align="center">Wapliss: hosted WhatsApp MCP server for AI assistants</h1>
 
 <p align="center">
-  <strong>Use your own WhatsApp from Claude, ChatGPT, Gemini, Perplexity, DeepSeek, GitHub Copilot, Grok, Cursor or any MCP client.</strong><br />
+  <strong>Use your own WhatsApp from Claude, ChatGPT, Gemini, Perplexity, DeepSeek, GitHub Copilot, Grok, Muse, Codex, Cursor or any MCP client.</strong><br />
   Read and summarize chats and groups, and send messages, files, locations and polls, always with your confirmation.
 </p>
 
@@ -73,6 +73,8 @@ For an unbiased comparison of all the options (self-hosted, hosted and the offic
 | **DeepSeek** (`dsh`) | Plugin from the DeepSeek plugin index | [guide](https://wapliss.com/en/deepseek) · [repo](https://github.com/wapliss/whatsapp-for-deepseek) |
 | **GitHub Copilot** (VS Code, CLI) | `mcp.json` with `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/copilot) · [repo](https://github.com/wapliss/whatsapp-for-copilot) |
 | **Grok** | Remote MCP server `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/grok) · [repo](https://github.com/wapliss/whatsapp-for-grok) |
+| **Muse** (Meta) | Ask Muse in a chat to create a custom connector for `https://wapliss.com/mcp` | [guide](https://wapliss.com/en/muse) · [repo](https://github.com/wapliss/whatsapp-for-muse) |
+| **Codex** (OpenAI) | `codex mcp add wapliss --url https://wapliss.com/mcp`, then `codex mcp login wapliss` | [guide](https://wapliss.com/en/codex) |
 | **Microsoft 365 Copilot** | Agents Toolkit package | [repo](https://github.com/wapliss/whatsapp-for-m365-copilot) |
 | **Qwen Code** (通义千问) | `qwen mcp add --transport http wapliss https://wapliss.com/mcp/v1` | [repo (中文)](https://github.com/wapliss/whatsapp-for-qwen) |
 | **Kimi Code** (Moonshot AI) | `kimi mcp add --transport http --auth oauth wapliss https://wapliss.com/mcp/v1` | [repo (中文)](https://github.com/wapliss/whatsapp-for-kimi) |
@@ -200,7 +202,7 @@ Assistants that respect MCP annotations ask before every send. Wapliss also enfo
 Self-hosted projects run on your computer and stop when it sleeps; you maintain the session and updates. Wapliss is hosted 24/7, uses OAuth so web and mobile assistants can connect, and adds voice-note transcripts, photo descriptions, files and a REST API. See the [WhatsApp MCP guide](https://github.com/wapliss/whatsapp-mcp-guide) for a neutral comparison.
 
 **Which assistants work?**
-Any client that supports remote MCP servers: Claude, ChatGPT, Gemini (CLI / Antigravity), Perplexity, DeepSeek, GitHub Copilot, Grok, Microsoft 365 Copilot, Qwen Code, Kimi Code, TRAE, CodeBuddy, Cherry Studio, Cursor, Claude Code, Codex and others.
+Any client that supports remote MCP servers: Claude, ChatGPT, Gemini (CLI / Antigravity), Perplexity, DeepSeek, GitHub Copilot, Grok, Muse, Microsoft 365 Copilot, Qwen Code, Kimi Code, TRAE, CodeBuddy, Cherry Studio, Cursor, Claude Code, Codex and others.
 
 ## Listed in
 
@@ -218,7 +220,7 @@ Any client that supports remote MCP servers: Claude, ChatGPT, Gemini (CLI / Anti
 | [whatsapp-ai-prompts](https://github.com/wapliss/whatsapp-ai-prompts) | 40+ prompts to use WhatsApp with AI assistants |
 | [wapliss-api-examples](https://github.com/wapliss/wapliss-api-examples) | REST API and webhook examples (curl, Node.js, Python, n8n) |
 | [whatsapp-mcp-guide](https://github.com/wapliss/whatsapp-mcp-guide) | How to connect WhatsApp to AI assistants with MCP: options, security, checklist |
-| [whatsapp-for-claude](https://github.com/wapliss/whatsapp-for-claude), [whatsapp-for-chatgpt](https://github.com/wapliss/whatsapp-for-chatgpt), [whatsapp-for-gemini](https://github.com/wapliss/whatsapp-for-gemini), [whatsapp-for-perplexity](https://github.com/wapliss/whatsapp-for-perplexity), [whatsapp-for-deepseek](https://github.com/wapliss/whatsapp-for-deepseek), [whatsapp-for-copilot](https://github.com/wapliss/whatsapp-for-copilot), [whatsapp-for-grok](https://github.com/wapliss/whatsapp-for-grok), [whatsapp-for-m365-copilot](https://github.com/wapliss/whatsapp-for-m365-copilot) | Packages for each assistant |
+| [whatsapp-for-claude](https://github.com/wapliss/whatsapp-for-claude), [whatsapp-for-chatgpt](https://github.com/wapliss/whatsapp-for-chatgpt), [whatsapp-for-gemini](https://github.com/wapliss/whatsapp-for-gemini), [whatsapp-for-perplexity](https://github.com/wapliss/whatsapp-for-perplexity), [whatsapp-for-deepseek](https://github.com/wapliss/whatsapp-for-deepseek), [whatsapp-for-copilot](https://github.com/wapliss/whatsapp-for-copilot), [whatsapp-for-grok](https://github.com/wapliss/whatsapp-for-grok), [whatsapp-for-muse](https://github.com/wapliss/whatsapp-for-muse), [whatsapp-for-m365-copilot](https://github.com/wapliss/whatsapp-for-m365-copilot) | Packages for each assistant |
 | [whatsapp-for-qwen](https://github.com/wapliss/whatsapp-for-qwen), [whatsapp-for-kimi](https://github.com/wapliss/whatsapp-for-kimi), [whatsapp-for-trae](https://github.com/wapliss/whatsapp-for-trae), [whatsapp-for-codebuddy](https://github.com/wapliss/whatsapp-for-codebuddy), [whatsapp-for-cherry-studio](https://github.com/wapliss/whatsapp-for-cherry-studio) | 中文版：通义千问、Kimi、TRAE、腾讯 CodeBuddy、Cherry Studio（适合外贸团队） |
 
 ## Support
