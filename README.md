@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-hub">Website</a> ·
-  <a href="https://wapliss.com/en/whatsapp-mcp?utm_source=github&utm_medium=readme&utm_campaign=wapliss-hub">WhatsApp MCP guide</a> ·
+  <a href="https://wapliss.com/whatsapp-mcp?utm_source=github&utm_medium=readme&utm_campaign=wapliss-hub">WhatsApp MCP guide</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#tools">Tools</a> ·
   <a href="#faq">FAQ</a>
@@ -18,7 +18,7 @@
   <a href="https://glama.ai/mcp/connectors/io.github.proteuscrypto/wapliss"><img alt="Listed on Glama" src="https://img.shields.io/badge/Glama-listed-6c47ff"></a>
   <img alt="Remote MCP server, Streamable HTTP" src="https://img.shields.io/badge/remote%20MCP-Streamable%20HTTP-25d366">
   <img alt="OAuth 2.1" src="https://img.shields.io/badge/auth-OAuth%202.1-555">
-  <a href="https://wapliss.com/precios?utm_source=github&utm_medium=readme&utm_campaign=wapliss-hub"><img alt="Free plan" src="https://img.shields.io/badge/plan-free-brightgreen"></a>
+  <a href="https://wapliss.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=wapliss-hub"><img alt="Free plan" src="https://img.shields.io/badge/plan-free-brightgreen"></a>
 </p>
 
 ---
@@ -66,22 +66,22 @@ For an unbiased comparison of all the options (self-hosted, hosted and the offic
 
 | Assistant | Where to add it | Package / guide |
 | --- | --- | --- |
-| **Claude** (web, desktop, mobile) | Settings → Connectors → **Add custom connector** → `https://wapliss.com/mcp` | [guide](https://wapliss.com/en/claude) · [plugin repo](https://github.com/wapliss/whatsapp-for-claude) |
-| **ChatGPT** | Settings → Apps / Connectors → developer mode → add MCP server `https://wapliss.com/mcp` | [guide](https://wapliss.com/en/chatgpt) · [plugin repo](https://github.com/wapliss/whatsapp-for-chatgpt) |
-| **Gemini** | Gemini CLI / Antigravity: remote MCP server `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/gemini) · [repo](https://github.com/wapliss/whatsapp-for-gemini) |
-| **Perplexity** | Plugins → Add custom → Import from GitHub, or Connectors → Custom connector `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/perplexity) · [repo](https://github.com/wapliss/whatsapp-for-perplexity) |
-| **DeepSeek** (`dsh`) | Plugin from the DeepSeek plugin index | [guide](https://wapliss.com/en/deepseek) · [repo](https://github.com/wapliss/whatsapp-for-deepseek) |
-| **GitHub Copilot** (VS Code, CLI) | `mcp.json` with `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/copilot) · [repo](https://github.com/wapliss/whatsapp-for-copilot) |
-| **Grok** | Remote MCP server `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/en/grok) · [repo](https://github.com/wapliss/whatsapp-for-grok) |
-| **Muse** (Meta) | Ask Muse in a chat to create a custom connector for `https://wapliss.com/mcp` | [guide](https://wapliss.com/en/muse) · [repo](https://github.com/wapliss/whatsapp-for-muse) |
-| **Codex** (OpenAI) | `codex mcp add wapliss --url https://wapliss.com/mcp`, then `codex mcp login wapliss` | [guide](https://wapliss.com/en/codex) |
+| **Claude** (web, desktop, mobile) | Settings → Connectors → **Add custom connector** → `https://wapliss.com/mcp` | [guide](https://wapliss.com/claude) · [plugin repo](https://github.com/wapliss/whatsapp-for-claude) |
+| **ChatGPT** | Plugins → Add → Custom MCP server → `https://wapliss.com/mcp`, sign in with OAuth | [guide](https://wapliss.com/chatgpt) · [plugin repo](https://github.com/wapliss/whatsapp-for-chatgpt) |
+| **Gemini** | Gemini app: Customize → Connected Apps → Connectors → + Custom → `https://wapliss.com/mcp/v1`. Also Gemini CLI and Antigravity | [guide](https://wapliss.com/gemini) · [repo](https://github.com/wapliss/whatsapp-for-gemini) |
+| **Perplexity** | Plugins → Add custom → Import from GitHub, or Connectors → Custom connector `https://wapliss.com/mcp/v1`. Needs a paid Perplexity plan | [guide](https://wapliss.com/perplexity) · [repo](https://github.com/wapliss/whatsapp-for-perplexity) |
+| **DeepSeek** (`dsh`) | Plugin from the DeepSeek plugin index | [guide](https://wapliss.com/deepseek) · [repo](https://github.com/wapliss/whatsapp-for-deepseek) |
+| **GitHub Copilot** (VS Code, CLI) | `mcp.json` with `https://wapliss.com/mcp/v1` | [guide](https://wapliss.com/copilot) · [repo](https://github.com/wapliss/whatsapp-for-copilot) |
+| **Grok** | grok.com: Connectors → New Connector → Custom → `https://wapliss.com/mcp/v1`. Also Grok Build | [guide](https://wapliss.com/grok) · [repo](https://github.com/wapliss/whatsapp-for-grok) |
+| **Muse** (Meta) | Ask Muse in a chat to create a custom connector for `https://wapliss.com/mcp` | [guide](https://wapliss.com/muse) · [repo](https://github.com/wapliss/whatsapp-for-muse) |
+| **Codex** (OpenAI) | `codex mcp add wapliss --url https://wapliss.com/mcp`, then `codex mcp login wapliss` | [guide](https://wapliss.com/codex) |
 | **Microsoft 365 Copilot** | Agents Toolkit package | [repo](https://github.com/wapliss/whatsapp-for-m365-copilot) |
 | **Qwen Code** (通义千问) | `qwen mcp add --transport http wapliss https://wapliss.com/mcp/v1` | [repo (中文)](https://github.com/wapliss/whatsapp-for-qwen) |
 | **Kimi Code** (Moonshot AI) | `kimi mcp add --transport http --auth oauth wapliss https://wapliss.com/mcp/v1` | [repo (中文)](https://github.com/wapliss/whatsapp-for-kimi) |
 | **TRAE** (ByteDance) | Settings → MCP → Add Manually (API key) | [repo (中文)](https://github.com/wapliss/whatsapp-for-trae) |
 | **CodeBuddy** (Tencent) | `codebuddy mcp add wapliss --transport http https://wapliss.com/mcp/v1` | [repo (中文)](https://github.com/wapliss/whatsapp-for-codebuddy) |
 | **Cherry Studio** (DeepSeek, Qwen, Kimi, Doubao, GLM) | Settings → MCP Servers → Import from JSON | [repo (中文)](https://github.com/wapliss/whatsapp-for-cherry-studio) |
-| **Cursor, Claude Code, Codex, any MCP client** | Add a remote (Streamable HTTP) server | snippets below |
+| **Cursor, Claude Code, any MCP client** | Add a remote (Streamable HTTP) server | snippets below |
 
 ### Config snippets
 
@@ -111,21 +111,24 @@ claude mcp add --transport http wapliss https://wapliss.com/mcp/v1
 }
 ```
 
-**Clients without OAuth:** create a personal API key in the Wapliss dashboard (**Settings → API keys**) and send it as `Authorization: Bearer wp_live_…`.
+**Clients without OAuth:** create a personal API key in the Wapliss dashboard ([API section](https://wapliss.com/app/api)) and send it as `Authorization: Bearer wp_live_…`.
 
 ## Tools
 
+22 tools: 7 read, and 15 send or act on messages.
+
 | Area | Tools | What they do |
 | --- | --- | --- |
-| Chats | `get_chats`, `get_chat_history`, `get_message` | List and search conversations, read a chat or group in order, open one message (with its file on Pro) |
+| Chats | `get_chats`, `get_chat_history`, `get_message` | List and search conversations, read a chat or group in order, open one message (with its file: 10 per week on Free, included on Pro) |
 | Latest activity | `get_last_incoming_messages`, `get_last_outgoing_messages` | What you received or sent recently, across all chats |
 | Groups | `get_group` | Name, description, admins and participants |
 | Send | `send_text_message`, `send_image`, `send_document`, `send_audio`, `send_video`, `send_location`, `send_contact`, `send_poll`, `forward_messages` | Text, files (public URL or base64 up to 16 MB), locations, contact cards, polls, forwards |
+| Reply and manage | `reply_message`, `send_reaction`, `edit_message`, `delete_message`, `mark_read`, `set_typing` | Quote a message, react, edit your own text (15 minutes), delete your own message for everyone, mark as read, show typing |
 | Account | `get_account_status` | Plan, linked number, today's usage and limits |
 
-Every tool declares MCP annotations (`readOnlyHint`, `destructiveHint`, `idempotentHint`, `openWorldHint`). Send tools are marked **destructive**, so assistants ask before sending. A successful send means the message was **queued** (with a `queue_id`), not yet delivered.
+Every tool declares MCP annotations (`readOnlyHint`, `destructiveHint`, `idempotentHint`, `openWorldHint`). Tools that send or delete messages are marked **destructive**, so assistants can ask before using them. Results carry a `status`: `sent` (it left your WhatsApp), `failed`, or `queued` while WhatsApp has not confirmed it yet.
 
-**Voice notes, photos and documents.** Incoming voice notes (up to 10 minutes) are transcribed, so the assistant can read them. Photos get a short description and their visible text (faces are never identified); on Pro the assistant also receives the full image. On Pro, documents (PDF and office files) come with their text, page by page.
+**Voice notes, photos and documents.** Incoming voice notes (up to 10 minutes) are transcribed, so the assistant can read them. Photos get a short description and their visible text (faces are never identified); the assistant can also open the full image. Documents (PDF and office files) come with their text, page by page. Full files are limited to 10 per week on Free and included on Pro.
 
 ## Example prompts
 
@@ -144,13 +147,16 @@ More than 40 ready-to-use prompts: [whatsapp-ai-prompts](https://github.com/wapl
 | --- | --- | --- |
 | Price | US$ 0, no credit card | US$ 7 per month or US$ 70 per year |
 | Web dashboard | Full WhatsApp: all chats, files, sending | Same |
-| Chats your AI can read | 3 (pinned or most recent) | All |
-| History for the AI | Last 7 days | Full synced history |
-| AI reads per day | 50 | No daily cap |
+| Chats your AI can read | 3, chosen by you | All |
+| History for the AI | Last 30 days | Full synced history |
+| AI reads per day | 200 | No daily cap (120 calls per minute) |
 | Messages sent by the AI or API per day | 100, to up to 3 contacts | 2,000 per number |
+| New contacts per number | — | 30 per hour, 100 per day |
 | Voice-note transcripts / photo descriptions per day | 100 / 5 | 500 / 300 |
-| Files for the AI (photos, documents, audio) | Text only | Included |
-| Extra WhatsApp numbers | — | US$ 5 per month each |
+| Files for the AI (photos, documents, audio) | 10 full files per week | Included |
+| Extra WhatsApp numbers | — | US$ 5 per month or US$ 50 per year each |
+
+A new contact is a person who has never written to that number. The cap protects your number from WhatsApp blocks; replies, existing chats and groups are not counted.
 
 Details: [wapliss.com/pricing](https://wapliss.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=wapliss-hub).
 
@@ -178,11 +184,11 @@ Discovery endpoints for agents and crawlers:
 ## Security and privacy
 
 - **Only your own account.** An assistant can reach only the WhatsApp number you linked, and only after you authorize it with OAuth. You can revoke access at any time from the dashboard.
-- **Confirmation before sending.** Send tools are marked destructive; there is no bulk or unsolicited messaging (anti-spam limits apply).
+- **Confirmation before sending.** Tools that send or delete are marked destructive; there is no bulk or unsolicited messaging (anti-spam limits apply).
 - **Encrypted at rest.** Session credentials are stored encrypted (AES-256-GCM). Files sent as base64 are deleted after one hour.
 - **Unlinking is yours.** Remove "Wapliss" from WhatsApp → Linked devices, or unlink from the dashboard, and access stops immediately.
 
-More: [Security and privacy](https://wapliss.com/en/security) · [Privacy policy](https://wapliss.com/privacy-policy) · [Terms](https://wapliss.com/terms-of-service).
+More: [Security and privacy](https://wapliss.com/security) · [Privacy policy](https://wapliss.com/privacy-policy) · [Terms](https://wapliss.com/terms-of-service).
 
 ## FAQ
 
@@ -202,7 +208,7 @@ Assistants that respect MCP annotations ask before every send. Wapliss also enfo
 Self-hosted projects run on your computer and stop when it sleeps; you maintain the session and updates. Wapliss is hosted 24/7, uses OAuth so web and mobile assistants can connect, and adds voice-note transcripts, photo descriptions, files and a REST API. See the [WhatsApp MCP guide](https://github.com/wapliss/whatsapp-mcp-guide) for a neutral comparison.
 
 **Which assistants work?**
-Any client that supports remote MCP servers: Claude, ChatGPT, Gemini (CLI / Antigravity), Perplexity, DeepSeek, GitHub Copilot, Grok, Muse, Microsoft 365 Copilot, Qwen Code, Kimi Code, TRAE, CodeBuddy, Cherry Studio, Cursor, Claude Code, Codex and others.
+Any client that supports remote MCP servers: Claude, ChatGPT, Gemini (app, CLI and Antigravity), Perplexity, DeepSeek, GitHub Copilot, Grok, Muse, Microsoft 365 Copilot, Qwen Code, Kimi Code, TRAE, CodeBuddy, Cherry Studio, Cursor, Claude Code, Codex and others.
 
 ## Listed in
 

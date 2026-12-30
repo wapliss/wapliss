@@ -9,4 +9,4 @@ Copy the file for your client. All of them point to the hosted Wapliss MCP serve
 | VS Code / GitHub Copilot | [`vscode-mcp.json`](vscode-mcp.json) | `.vscode/mcp.json` |
 | Claude (web, desktop, mobile), ChatGPT | — | Add a custom connector with `https://wapliss.com/mcp` (see the main [README](../README.md#connect-your-assistant)) |
 
-Clients without OAuth: create a personal API key in the Wapliss dashboard (Settings → API keys) and send it as `Authorization: Bearer wp_live_…`.
+Clients without OAuth: create a personal API key in the Wapliss dashboard ([API section](https://wapliss.com/app/api)) and send it as `Authorization: Bearer wp_live_…`.

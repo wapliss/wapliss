@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- README (2026-12-30): 22 tools (reply, react, edit, delete, mark as read and typing added), send `status` values, current Free plan (3 chats you choose, 30 days, 200 reads per day, 10 full files per week), yearly price of extra numbers, new-contact limit, setup steps for ChatGPT, Gemini, Grok and Perplexity, and direct links to wapliss.com.
 - Muse (Meta): new [whatsapp-for-muse](https://github.com/wapliss/whatsapp-for-muse) repository. README: Muse and Codex added to the assistants table.
 - Repositories moved to the [wapliss](https://github.com/wapliss) GitHub organization (old `proteuscrypto/...` links redirect). Official MCP Registry name is now `io.github.wapliss/wapliss`; `io.github.proteuscrypto/wapliss` is deprecated.
 
