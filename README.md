@@ -33,6 +33,15 @@
 - **Any MCP client.** One URL works with every assistant that supports remote MCP servers.
 - **Free plan.** No credit card required.
 
+## What you can do with Wapliss
+
+- **Catch up:** summarize busy chats and groups, and see who is waiting for a reply.
+- **Find things:** look up messages, addresses, files and contacts.
+- **Understand media:** voice notes are transcribed and photos described.
+- **Reply and send:** messages, photos, documents, audio, video, locations, contacts and polls.
+- **Manage messages:** react, edit, delete, forward and mark as read.
+- **Connect anywhere:** Claude, ChatGPT, Gemini, Cursor and other MCP clients, with nothing to install.
+
 | | |
 | --- | --- |
 | MCP server (stable, English tool definitions) | `https://wapliss.com/mcp/v1` |
