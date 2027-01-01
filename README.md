@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=io.github.wapliss/wapliss"><img alt="Official MCP Registry: io.github.wapliss/wapliss" src="https://img.shields.io/badge/MCP%20Registry-io.github.wapliss%2Fwapliss-0a7cff"></a>
-  <a href="https://glama.ai/mcp/connectors/io.github.proteuscrypto/wapliss"><img alt="Listed on Glama" src="https://img.shields.io/badge/Glama-listed-6c47ff"></a>
+  <a href="https://glama.ai/mcp/connectors/io.github.wapliss/wapliss"><img alt="Listed on Glama" src="https://img.shields.io/badge/Glama-listed-6c47ff"></a>
   <a href="https://lobehub.com/mcp/wapliss-wapliss"><img alt="MCP Badge" src="https://lobehub.com/badge/mcp/wapliss-wapliss"></a>
   <img alt="Remote MCP server, Streamable HTTP" src="https://img.shields.io/badge/remote%20MCP-Streamable%20HTTP-25d366">
   <img alt="OAuth 2.1" src="https://img.shields.io/badge/auth-OAuth%202.1-555">
@@ -223,7 +223,7 @@ Any client that supports remote MCP servers: Claude, ChatGPT, Gemini (app, CLI a
 ## Listed in
 
 - [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.wapliss/wapliss) as `io.github.wapliss/wapliss` (this repository's [`server.json`](server.json))
-- [Glama MCP connectors](https://glama.ai/mcp/connectors/io.github.proteuscrypto/wapliss)
+- [Glama MCP connectors](https://glama.ai/mcp/connectors/io.github.wapliss/wapliss)
 - [mcpservers.org](https://mcpservers.org/search?query=wapliss)
 - [cursor.directory](https://cursor.directory/plugins/wapliss-whatsapp)
 - [TensorBlock awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)
